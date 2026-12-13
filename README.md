@@ -147,10 +147,12 @@ python scripts/update_news.py --output-dir data --window-hours 24 --rss-opml fee
 
 `.github/workflows/update-news.yml` 已经配置好定时任务。
 
-- 每 2 小时运行一次（北京时间 00:21、02:21、…、22:21；GitHub 可能排队延迟），使用单一定时表达式
+- 每 2 小时计划运行一次（北京时间 00:47、02:47、…、22:47），每天 12 个时段。GitHub 可能延迟或跳过，并非准点保证
 - 快照超过 6 小时未更新时，首页明确显示过期警告，历史源健康不再显示为实时正常
 - 自动生成并提交 `data/*.json`
-- 更新完成后只把网页运行所需的静态文件和五个公开数据快照部署到 GitHub Pages，并检查线上快照时间
+- 部署与线上检查使用本轮生成的同一提交，只发布网页静态文件和五个公开快照。检查生成时间、触发方式和运行编号
+- [来源状态](https://radar.aivora.cn/data/source-status.json)的 `refresh.event` 区分定时（`schedule`）、手动（`workflow_dispatch`）和代码推送（`push`）。确认自动恢复须在[定时记录](https://github.com/dongyu19920904/ai-news-radar/actions/workflows/update-news.yml?query=event%3Aschedule)找到修复后新建的同一 `refresh.run_id`，首次尝试（`run_attempt=1`）的采集、部署、线上检查均成功，快照时间已推进
+- 部署前检查本轮快照仍为 `master` 最新提交，防止重跑旧任务覆盖较新的数据。旧任务若因分支前进被拦截，应优先检查最新运行，不要反复重跑旧部署
 - 如果没有设置 `FOLLOW_OPML_B64`，线上工作流会自动使用公开示例 `feeds/follow.example.opml`，让页面展示 RSS/OPML 能力
 - 如果设置 `FOLLOW_OPML_B64`，会优先自动解码为私有 `feeds/follow.opml`
 - 如果设置 `EMAIL_DIGEST_ENABLED=1`、`AGENTMAIL_API_KEY`、`AGENTMAIL_INBOX_ID`，会生成脱敏邮箱摘要

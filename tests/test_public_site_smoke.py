@@ -49,3 +49,16 @@ def test_smoke_rejects_an_empty_feed(monkeypatch):
     mock_requests(monkeypatch, data)
     with pytest.raises(AssertionError, match="empty"):
         verify("https://radar.aivora.cn/", generated)
+
+
+@pytest.mark.parametrize("event,run_id", [("push", "51"), ("workflow_dispatch", "51"), ("schedule", "50")])
+def test_fresh_manual_or_other_run_cannot_prove_scheduled_recovery(monkeypatch, event, run_id):
+    generated = datetime.now(timezone.utc).isoformat()
+    data = payloads(generated)
+    mock_requests(monkeypatch, data)
+    status = data["source-status.json"]
+    status["refresh"] = {"event": event, "run_id": run_id}
+    with pytest.raises(AssertionError, match="refresh"):
+        verify("https://radar.aivora.cn/", generated, expected_event="schedule", expected_run_id="51")
+    status["refresh"] = {"event": "schedule", "run_id": "51"}
+    assert verify("https://radar.aivora.cn/", generated, "schedule", "51")["refresh"] == status["refresh"]

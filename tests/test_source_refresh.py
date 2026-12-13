@@ -7,6 +7,30 @@ from scripts import update_news as news
 NOW = datetime(2026, 10, 16, 6, tzinfo=timezone.utc)
 
 
+def test_iris_down_does_not_spend_the_shared_retry_budget(monkeypatch):
+    def fail_fast(session, url, **kwargs):
+        assert session.get_adapter(url).max_retries.total == 0
+        assert kwargs["timeout"] == (5, 10)
+        raise news.requests.Timeout("iris unavailable")
+
+    monkeypatch.setattr(news.requests.Session, "get", fail_fast)
+    with news.create_session() as session:
+        with pytest.raises(news.requests.Timeout):
+            news.fetch_iris(session, NOW)
+        assert session.get_adapter("https://example.org/").max_retries.total == 3
+
+
+def test_refresh_receipt_only_includes_the_public_trigger_and_numeric_run(monkeypatch):
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "schedule")
+    monkeypatch.setenv("GITHUB_RUN_ID", "12345")
+    assert news.refresh_receipt() == {"event": "schedule", "run_id": "12345"}
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "unexpected")
+    assert news.refresh_receipt() is None
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "workflow_dispatch")
+    monkeypatch.setenv("GITHUB_RUN_ID", "not a run")
+    assert news.refresh_receipt() is None
+
+
 def test_hubtoday_reads_the_migrated_feed_with_source_dates():
     class Response:
         content = b'''<rss version="2.0"><channel><item><title>OpenAI launches a new model</title>

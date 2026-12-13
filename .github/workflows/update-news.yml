@@ -17,9 +17,9 @@ on:
       - "sitemap.xml"
       - "tokens.css"
   schedule:
-    # One UTC schedule, every two hours at :21 (00:21, 02:21, ... in Shanghai).
+    # One UTC schedule, every two hours at :47 (00:47, 02:47, ... in Shanghai).
     # A real schedule event, not workflow_dispatch, must verify reactivation.
-    - cron: "21 */2 * * *"
+    - cron: "47 */2 * * *"
 
 concurrency:
   group: update-ai-news-${{ github.ref }}
@@ -32,8 +32,11 @@ permissions:
 
 jobs:
   update:
+    if: github.ref == 'refs/heads/master'
     timeout-minutes: 15
     runs-on: ubuntu-latest
+    outputs:
+      snapshot_sha: ${{ steps.snapshot.outputs.sha }}
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -112,6 +115,10 @@ jobs:
           git commit -m "chore: update ai news snapshot"
           git push
 
+      - name: Identify this run's snapshot
+        id: snapshot
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
   deploy:
     needs: update
     timeout-minutes: 10
@@ -124,10 +131,10 @@ jobs:
       pages: write
       id-token: write
     steps:
-      - name: Checkout latest snapshot
+      - name: Checkout this run's snapshot
         uses: actions/checkout@v6
         with:
-          ref: master
+          ref: ${{ needs.update.outputs.snapshot_sha }}
 
       - name: Prepare public site
         run: |
@@ -140,6 +147,15 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      - name: Reject superseded snapshots on deployment retries
+        env:
+          SNAPSHOT_SHA: ${{ needs.update.outputs.snapshot_sha }}
+        shell: bash
+        run: |
+          test "$SNAPSHOT_SHA" = "$(git rev-parse HEAD)"
+          current=$(git ls-remote --exit-code origin refs/heads/master | cut -f1)
+          test "$SNAPSHOT_SHA" = "$current"
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
@@ -150,7 +166,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
   smoke:
-    needs: deploy
+    needs: [update, deploy]
     timeout-minutes: 5
     runs-on: ubuntu-latest
     permissions:
@@ -158,10 +174,13 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: master
+          ref: ${{ needs.update.outputs.snapshot_sha }}
       - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
       - run: python -m pip install -r requirements.txt
       - name: Verify published snapshots
-        run: python scripts/verify_public_site.py --base-url https://radar.aivora.cn/ --expected-generated-at "$(python -c 'import json; print(json.load(open("data/latest-24h.json"))["generated_at"])')"
+        run: |
+          generated=$(python -c 'import json; print(json.load(open("data/latest-24h.json"))["generated_at"])')
+          python scripts/verify_public_site.py --base-url https://radar.aivora.cn/ --expected-generated-at "$generated" \
+            --expected-event "$GITHUB_EVENT_NAME" --expected-run-id "$GITHUB_RUN_ID"

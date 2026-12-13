@@ -950,7 +950,10 @@ def fetch_iris(session: requests.Session, now: datetime) -> list[RawItem]:
     site_id = "iris"
     site_name = "Info Flow"
 
-    r = session.get("https://iris.findtruman.io/web/info_flow", timeout=30)
+    # This optional directory can take minutes to return repeated 502s.
+    # Only its first hop gets one attempt. Other feeds retain normal retries.
+    session.mount("https://iris.findtruman.io/", HTTPAdapter(max_retries=0))
+    r = session.get("https://iris.findtruman.io/web/info_flow", timeout=(5, 10))
     r.raise_for_status()
     html = r.text
 
@@ -3402,6 +3405,15 @@ def build_briefing_lite_payload(
     }
 
 
+def refresh_receipt() -> dict[str, str] | None:
+    """Public run identity, so a manual backfill cannot look like a scheduled refresh."""
+    event = os.environ.get("GITHUB_EVENT_NAME")
+    run_id = os.environ.get("GITHUB_RUN_ID", "")
+    if event in {"schedule", "push", "workflow_dispatch"} and re.fullmatch(r"[0-9]+", run_id):
+        return {"event": event, "run_id": run_id}
+    return None
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Aggregate AI news updates from multiple sources")
     parser.add_argument("--output-dir", default="data", help="Directory for output JSON files")
@@ -3649,6 +3661,7 @@ def main() -> int:
 
     status_payload = {
         "generated_at": iso(now),
+        "refresh": refresh_receipt(),
         "sites": statuses,
         "successful_sites": sum(1 for s in statuses if s["ok"]),
         "failed_sites": [s["site_id"] for s in statuses if not s["ok"]],

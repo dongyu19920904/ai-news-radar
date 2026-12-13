@@ -90,7 +90,17 @@ test("stale snapshots have a visible warning and do not claim live source health
 });
 
 test("one bounded two-hour schedule and publication verification remain enabled", () => {
-  assert.deepEqual([...workflow.matchAll(/- cron: "([^"]+)"/g)].map((match) => match[1]), ["21 */2 * * *"]);
+  assert.deepEqual([...workflow.matchAll(/- cron: "([^"]+)"/g)].map((match) => match[1]), ["47 */2 * * *"]);
   assert.match(workflow, /workflow_dispatch:/);
-  assert.match(workflow, /smoke:[\s\S]*needs: deploy/);
+  assert.match(workflow, /smoke:\s+needs: \[update, deploy\]/);
+  assert.equal(workflow.match(/ref: \$\{\{ needs\.update\.outputs\.snapshot_sha \}\}/g)?.length, 2);
+  assert.match(workflow, /--expected-event "\$GITHUB_EVENT_NAME" --expected-run-id "\$GITHUB_RUN_ID"/);
+});
+
+test("non-default branches and superseded snapshots cannot be published on retry", () => {
+  assert.match(workflow, /update:\s+if: github.ref == 'refs\/heads\/master'/);
+  const guard = workflow.indexOf("git ls-remote --exit-code origin refs/heads/master");
+  assert.ok(guard > workflow.indexOf("  deploy:") && guard < workflow.indexOf("uses: actions/deploy-pages@"));
+  assert.ok(workflow.includes('test "$SNAPSHOT_SHA" = "$(git rev-parse HEAD)"'));
+  assert.ok(workflow.includes('test "$SNAPSHOT_SHA" = "$current"'));
 });
