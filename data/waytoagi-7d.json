@@ -1,233 +1,243 @@
 {
-  "generated_at": "2026-11-24T01:19:30.613667Z",
+  "generated_at": "2026-12-13T02:26:27.337540Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
   "window_days": 7,
-  "latest_date": "2026-11-22",
-  "count_today": 7,
+  "latest_date": "2026-12-11",
+  "count_today": 8,
   "updates_today": [
     {
-      "date": "2026-11-22",
-      "title": "这一次，我们把黑客松搬进了乐队 Live 现场，4小时能做出怎样的AI舞台视觉？11月20—21日，WaytoAGI与 ACE-CON联合发起首届 AI×音乐视觉黑客松，剪映提供独家工具支持，近 600 人报名、38 支队伍进入线下，最终8支作品登上国家会议中心主舞台，与乐队同台共演。来看看，当代码、画面和摇滚相遇，创作者们交出了怎样的现场答卷。",
+      "date": "2026-12-11",
+      "title": "老金用开源桌宠接入实时语音助手 MOSS-Live 1.1，测了三个场景：边聊边改晚餐要求、开摄像头聊穿搭、共享屏幕梳理工作。想做语音助手或桌面机器人的朋友，可以看看它怎么把聊天和查资料分开，让两件事同时进行的。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-22",
-      "title": "给每个员工配上 AI，公司就会更高效吗？产品经理用 AI 写出 300 页需求，工程师再用 AI 压成一句话，忙了一圈，真正需要对齐的信息反而丢了。这篇文章从这个困境出发，拆解了面向个人和企业的Agent为什么走向不同。",
+      "date": "2026-12-11",
+      "title": "如果你也想做剧情科普或带货短视频，这篇文章不容错过。作者拆解了这类视频的制作流程：用豆包写对话、拆分镜，把脚本切成 15 秒片段，再用 LibTV 固定角色和声音，最后在剪映里拼接、加字幕。文中有可复用的提示词，也讲了怎么避免换镜头就换脸、换声音。你可以先拿一个自己熟悉的选题上手试试！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-22",
-      "title": "生图好看，不代表改图好用：人物换个场景就变脸，一张图改上几轮就开始发糊。小歪用 100 多张图、10 个实用场景，对比了四款生图模型，把海报排版、角色一致性、电商合成和连续十轮改图都测了一遍。",
+      "date": "2026-12-11",
+      "title": "你是否也遇到过AI Agent一做长任务就反复翻文件、忘了查过什么的问题？文中结合实测案例解释了为什么删得勤反而可能增加成本。下次如果遇到长任务掉链子，可以先看看哪些信息要随手可见、哪些按需查回，再决定怎么压缩。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-22",
-      "title": "提示词越写越长，AI 还是跑偏，问题可能出在资料、工具或验收环节。这篇把提示词、上下文、Harness 和 Loop 四层拆开讲清：说清任务、给对信息、配好工具与检查，再让整套流程自动运行。",
+      "date": "2026-12-11",
+      "title": "不画多边形模型，怎么做出一款 3D 像素游戏，甚至让角色在游戏里像蜡一样融化？作者用公式定义物体形状，再用大量细小的点呈现表面细节，最后把画面收进一套 32 色主色板，最后做出了统一的像素质感。一起来看看！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-22",
-      "title": "作者整理了一份第二届GEO大会Day 2的笔记，主要汇总了8个分享主题、2场实操和13轮答疑，覆盖国内视频矩阵、海外媒体合作、AI 产品增长与个人品牌经营。对GEO感兴趣的大家，不要错过！",
+      "date": "2026-12-11",
+      "title": "OpenAI 在 2026 年 12 月 11 日发布 GPT-6.3 Astra。我们把新能力、价格和社区实测的案例整理到了一起。如果你正考虑拿它做开发或内容创作，可以先看看。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-22",
-      "title": "Antigravity 还能拿来做什么？这份实战手册把使用场景扩展到了视频分镜拆解、深度长文写作和定时任务，从安装配置、模型选择到多个 Agent 分工协作，都配了可复用的命令与提示词。可以上手试试！",
+      "date": "2026-12-11",
+      "title": "Midjourney 发布了 v9，选择持续深耕审美，牺牲一部分细节精度，走出独特路线。汗青这篇思考或许能帮你看懂不同图像模型的取舍逻辑，理解审美在 AI 产品里稀缺的价值。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-22",
-      "title": "Agent 能不能自己积累经验、改进技能，还越用越省钱？本期精选的10篇AI 论文从让 AI 记住每次修改的得失、自动盯训练，到精简 Skill、审核高风险更新，集中探讨了“如何让智能体持续进步”。做 Agent 开发或关注 AI 研究的朋友，可以重点看看其中的实践思路。",
+      "date": "2026-12-11",
+      "title": "AI 生成的角色单看挺像像素画，放进游戏里却边缘发糊，跟背景也不像同一个画风？这篇文章用改造前后的对比图，拆解了 8 条像素风规则，适合第一次用 AI 做像素游戏、想把画面做得更统一的朋友做参考。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "AI 工具站上线了，想让第一批用户找到你，却卡在筛目录、重复填表、投完还得挨个查？作者对比了手投、外包和用通用 AI 代填的坑，适合刚把产品推向海外的独立开发者做参考。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
-  "count_7d": 37,
+  "count_7d": 38,
   "updates_7d": [
     {
-      "date": "2026-11-22",
-      "title": "这一次，我们把黑客松搬进了乐队 Live 现场，4小时能做出怎样的AI舞台视觉？11月20—21日，WaytoAGI与 ACE-CON联合发起首届 AI×音乐视觉黑客松，剪映提供独家工具支持，近 600 人报名、38 支队伍进入线下，最终8支作品登上国家会议中心主舞台，与乐队同台共演。来看看，当代码、画面和摇滚相遇，创作者们交出了怎样的现场答卷。",
+      "date": "2026-12-11",
+      "title": "老金用开源桌宠接入实时语音助手 MOSS-Live 1.1，测了三个场景：边聊边改晚餐要求、开摄像头聊穿搭、共享屏幕梳理工作。想做语音助手或桌面机器人的朋友，可以看看它怎么把聊天和查资料分开，让两件事同时进行的。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-22",
-      "title": "给每个员工配上 AI，公司就会更高效吗？产品经理用 AI 写出 300 页需求，工程师再用 AI 压成一句话，忙了一圈，真正需要对齐的信息反而丢了。这篇文章从这个困境出发，拆解了面向个人和企业的Agent为什么走向不同。",
+      "date": "2026-12-11",
+      "title": "如果你也想做剧情科普或带货短视频，这篇文章不容错过。作者拆解了这类视频的制作流程：用豆包写对话、拆分镜，把脚本切成 15 秒片段，再用 LibTV 固定角色和声音，最后在剪映里拼接、加字幕。文中有可复用的提示词，也讲了怎么避免换镜头就换脸、换声音。你可以先拿一个自己熟悉的选题上手试试！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-22",
-      "title": "生图好看，不代表改图好用：人物换个场景就变脸，一张图改上几轮就开始发糊。小歪用 100 多张图、10 个实用场景，对比了四款生图模型，把海报排版、角色一致性、电商合成和连续十轮改图都测了一遍。",
+      "date": "2026-12-11",
+      "title": "你是否也遇到过AI Agent一做长任务就反复翻文件、忘了查过什么的问题？文中结合实测案例解释了为什么删得勤反而可能增加成本。下次如果遇到长任务掉链子，可以先看看哪些信息要随手可见、哪些按需查回，再决定怎么压缩。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-22",
-      "title": "提示词越写越长，AI 还是跑偏，问题可能出在资料、工具或验收环节。这篇把提示词、上下文、Harness 和 Loop 四层拆开讲清：说清任务、给对信息、配好工具与检查，再让整套流程自动运行。",
+      "date": "2026-12-11",
+      "title": "不画多边形模型，怎么做出一款 3D 像素游戏，甚至让角色在游戏里像蜡一样融化？作者用公式定义物体形状，再用大量细小的点呈现表面细节，最后把画面收进一套 32 色主色板，最后做出了统一的像素质感。一起来看看！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-22",
-      "title": "作者整理了一份第二届GEO大会Day 2的笔记，主要汇总了8个分享主题、2场实操和13轮答疑，覆盖国内视频矩阵、海外媒体合作、AI 产品增长与个人品牌经营。对GEO感兴趣的大家，不要错过！",
+      "date": "2026-12-11",
+      "title": "OpenAI 在 2026 年 12 月 11 日发布 GPT-6.3 Astra。我们把新能力、价格和社区实测的案例整理到了一起。如果你正考虑拿它做开发或内容创作，可以先看看。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-22",
-      "title": "Antigravity 还能拿来做什么？这份实战手册把使用场景扩展到了视频分镜拆解、深度长文写作和定时任务，从安装配置、模型选择到多个 Agent 分工协作，都配了可复用的命令与提示词。可以上手试试！",
+      "date": "2026-12-11",
+      "title": "Midjourney 发布了 v9，选择持续深耕审美，牺牲一部分细节精度，走出独特路线。汗青这篇思考或许能帮你看懂不同图像模型的取舍逻辑，理解审美在 AI 产品里稀缺的价值。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-22",
-      "title": "Agent 能不能自己积累经验、改进技能，还越用越省钱？本期精选的10篇AI 论文从让 AI 记住每次修改的得失、自动盯训练，到精简 Skill、审核高风险更新，集中探讨了“如何让智能体持续进步”。做 Agent 开发或关注 AI 研究的朋友，可以重点看看其中的实践思路。",
+      "date": "2026-12-11",
+      "title": "AI 生成的角色单看挺像像素画，放进游戏里却边缘发糊，跟背景也不像同一个画风？这篇文章用改造前后的对比图，拆解了 8 条像素风规则，适合第一次用 AI 做像素游戏、想把画面做得更统一的朋友做参考。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-21",
-      "title": "这套Agent工程方案提出了一个“循环+依赖图”双层架构，可以解决开发者逐行审核、沦为流程瓶颈的痛点。",
+      "date": "2026-12-11",
+      "title": "AI 工具站上线了，想让第一批用户找到你，却卡在筛目录、重复填表、投完还得挨个查？作者对比了手投、外包和用通用 AI 代填的坑，适合刚把产品推向海外的独立开发者做参考。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-21",
-      "title": "模型榜单看了不少，那换到自己的任务里到底谁更好用？小歪给 Gemini 4 Neon、Claude Opus 5.5 和 GPT-6.2 同一道题：不用生图模型，纯代码制作跨越 20 个艺术时代的动画，把三家的成片放在一起进行了一个对比。正在选模型、考虑订阅的朋友，可以先看这组实测，再判断画面、速度和使用成本哪项更符合自己的需求。",
+      "date": "2026-12-10",
+      "title": "这篇整理了 7 种谷歌生态工具与权益接入方式，把云端算力、图片视频生成和办公操作接进 AI 编程工具 Antigravity，用一个聊天窗口就可以串起多步任务。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-21",
-      "title": "想让品牌被 AI 搜到、推荐，靠批量发文章就够了吗？这份第二届 GEO 大会首日复盘，汇总了品牌方、服务商和出海创业者的实战分享：从用户会怎么问、内容该发在哪，到官网如何承接客户、效果怎样监测，也谈了低价接单和需求失控带来的亏损。一起来看看！",
+      "date": "2026-12-10",
+      "title": "让 AI 自动跑代码，怎么防止它改错目录、误删电脑里的文件？这篇用“大房子、管家和玻璃隔离间”的比喻，讲清了沙箱如何限制程序能看到什么、能修改哪里，以及能否联网。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-21",
-      "title": "反复提醒 AI“想清楚再做、交付前检查”，结果它还是会跑偏？作者把以终为始、二八法则、逆向思考等 12 条做事常识，改写成 Agent 能执行的具体规则：什么情况下该追问、何时停下重查、交付前必须验证什么。或许会有所帮助！",
+      "date": "2026-12-10",
+      "title": "汗青用一周实测，拆解了 HappyWan 在刀剑打斗、足球和多人场景中的表现，也分享了一个实用思路：一次生成 45 秒的完整场景，再拆开剪辑，减少镜头衔接时的不一致。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-21",
-      "title": "作者公开了团队内部用AI剪辑视频的完整工作流：从脚本和口播素材出发，用参考图统一调色、Skill 设计分镜，再完成配乐、音效和剪辑。先打磨开头 30 秒，再扩展全片，用“时间码＋问题＋截图”让 AI 精准修改。适合做口播、教程和科普视频的创作者照着跑一遍。",
+      "date": "2026-12-10",
+      "title": "提示词写得很细，生成的视频却机位混乱、动作接不上？卡尔分享了在即梦中打磨的 4 个导演 Skill，让 AI 在生成前检查分镜、人物走位和镜头节奏，又结合 HappyWan 的实拍案例，展示了修改前后的差别。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-21",
-      "title": "LangChain 抛出 “知识工厂” 这套企业 Agent 落地思路，打破了只靠堆模型、加上下文的常见误区。如果你是在搭建企业内部智能体的开发者，或许可以帮你解决 Agent 看不懂内部规范、业务口径混乱、知识库难持续更新的核心难题。",
+      "date": "2026-12-10",
+      "title": "一条视频剪完，还要改封面、填多个平台的发布信息、挨个查数据，一个人做自媒体很容易被这些杂活拖住。作者分享了用 AI 助手 Antigravity 搭配剪辑工具 ChatCut 的工作流，把素材搜集、剪辑字幕、风格复用、多平台发布和数据复盘串起来。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-20",
-      "title": "想要摸清AI会不会主动推荐你的产品，这套可复用的AI可见性测试方法值得参考。作者以Notta Memo出海测试为案例，依托NIST、IAB行业标准，讲解了提示词设计、变量固定、结果判定、基线留存与复测逻辑，附带日志记录模板。",
+      "date": "2026-12-10",
+      "title": "AI 写的方案不够好，你却只能反复说“再优化一下”？作者从更换模型后的工作落差中发现：交付水平提高了，自己识别问题、指导修改的能力却未必跟上，尤其是职场新人，很容易跳过试错和反馈带来的成长。一起来看看他是如何解决的？",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-20",
-      "title": "想搭建自动化资讯短视频流水线的朋友别错过阿真这套Skill。她在多款主流大模型上实测对比之后发现，只要输入文稿即可自动生成配套画面，而且还有稳定的排版与灵活的动效，不用每次反复调试。可以上手试试！",
+      "date": "2026-12-09",
+      "title": "这份 OpenRouter 年度报告解读从平台真实调用数据出发，梳理了 Agent 用量增长、开源与闭源模型的分工，以及缓存和模型选择如何影响成本，解释了为什么跑分领先不一定意味着用得最多。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-20",
-      "title": "想低成本用 Agent 复刻 App 的开发者可以参考这套落地方案。作者依托 DeepSeek Harness，采用净室复刻思路，通过 ADB 真机采集解析界面，完整复刻了 Gemini Flow，花费了7个小时仅21元就跑通了全部功能。",
+      "date": "2026-12-09",
+      "title": "老金分享了用 MiniMax Code M4 搭建个人股市量化分析流程的实战思路，从大盘板块研判、个股基本面估值筛选，到因子设计、买卖规则、回测验证一步步落地。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-20",
-      "title": "做漫剧，大家都盯着人物，场景往往是最后才想起来的。看了这篇文章，做漫剧你再也不会为了场景而苦恼。",
+      "date": "2026-12-09",
+      "title": "文章写好了，怎么把它做成画面跟得上口播的视频？成峰把自己的 AI 剪辑流程拆成了七步：分镜、选风格、配音、出画面，再到配乐、音效和审片，每一步都配了可直接复用的提示词与开源工具。来上手试试！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-20",
-      "title": "GPT-6.2 Astra的表现两极分化，作者这篇文章拆解了其中四类典型问题，同时还对比了它的成本优势与适配场景。",
+      "date": "2026-12-09",
+      "title": "收藏了一堆 YouTube 教程，点开看了十分钟才发现没多少干货？作者用 Gemini Decision 1 做了开源选片插件，按实操含量、信息密度、软广等 16 个维度评分，还能切换“自媒体选题、硬核学习、日常防踩雷”三套标准。适合常刷教程、找选题的创作者和学习者，文中附有安装步骤，也延伸了素材筛选、生成内容质检等用法。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-20",
-      "title": "AI记忆带来便捷的同时，也暗藏困住人的风险。作者因写入“小白讲师”标签，导致AI持续把机会局限在培训赛道，不断强化刻板印象，甚至让自己慢慢认同这个单一身份。这篇思考给高频使用 Agent 的人也敲了警钟，提醒我们在人机共生中，别让 AI 的记忆框住自己更多潜在方向。",
+      "date": "2026-12-09",
+      "title": "招聘岗位变多了，为什么找工作还是很难？这份《2026 年末科技就业市场现状》报告深度解读，把“正在招聘”和“真正入职”的情况对比了下：产品经理相对抗跌，工程岗位内部明显分化，设计与用户研究承压，增长机会则延伸到 AI 落地、硬件和基础设施。准备求职、转型的朋友，可以重点看看不同岗位的技能要求如何变化，以及企业开始需要哪些能跨职能解决问题的人。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-19",
-      "title": "这篇文章用一条约48秒的短片，从人物定妆讲到最后一击。Claude/Codex写分镜，Seedance生成动态，每一步都附图片和可复制的提示词。",
+      "date": "2026-12-09",
+      "title": "小歪实测了 HappyWan 的局部编辑、45 秒短剧、动作参考和动态图形动画，还与 Seedance 2.5 做了音乐卡点同题对比，把亮点和不足都摆了出来。做短视频、短剧和产品广告的朋友，可以重点看看她怎么写提示词。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-19",
-      "title": "这篇文章按怎么安装、怎么部署、怎么使用、怎么控制四个维度，把可落地的长视频数字人完整方案拆解的很细。",
+      "date": "2026-12-09",
+      "title": "同样的爆款提示词，别人出片自然，轮到自己却频频换脸、动作失控？作者拆解了 205 条 Muse 视频提示词和真实样片，帮你先看懂一种类型怎么做、哪里容易出错，再动手复用，比盲抄整套提示词更有章法。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-19",
-      "title": "越来越多的开发者使用编码智能体来编写代码、运行检查和开启 PR。随着更多开发团队朝着 “软件工厂” 的方向发展，审批成为下一个瓶颈。跨多个仓库的常规修复和依赖更新可能会让工程师面对不断增加的待审批 PR 队列。",
+      "date": "2026-12-09",
+      "title": "Nano Banana 3发布了，阿真实测了商业摄影、中文海报和插画这些场景的出图效果。文中附有样图与提示词，也保留了翻车结果：人物一致性、多轮修改和复杂拆层仍不够稳定。对照这些案例，你也更容易判断哪些任务可以交给 AI，哪些环节还得自己把关。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-19",
-      "title": "谷歌 Gemini 4 Neon 重磅上线，与氩、碳、氢模型各司其职，定位是 Agent 集群调度中枢，对标 Opus、Sol。它可以调度子代理协同攻坚，独立搭建复杂 3D 场景、前端工程，在多项基准测试中都胜过竞品。开发者们可以上手试试！",
+      "date": "2026-12-09",
+      "title": "Google AI Ultra 20x 附赠每月 2500 点 Colab 算力，是小团队做海外短视频的低成本利器。作者实测用命令行工具调度显卡，搭配自动停卡机制规避幽灵扣费，按时段选 T4、L4 等性价比机型，跑通声音克隆、数字人、MiniMax H3 带货视频，单条镜头仅一毛多。这套方案大幅降低内容批量试错成本，适合做 TikTok 带货、模型调试，同时把抢卡、显存溢出等踩坑经验一并给出。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-19",
-      "title": "斯坦福新课CS329Z聚焦AI Agent工程落地，围绕Harness、编排框架、记忆机制、多智能体、评测与安全搭建了一套完整体系，适合有基础的开发者系统学习。",
+      "date": "2026-12-08",
+      "title": "这篇万字实操讲了个叫 Orca 的工具，让一个 AI 当总管拆任务，其余八个AI分头干活，还能按设定时间自动巡检。作者就挂着 9 个 “AI 员工” 和 13 条自动任务，从「写代码的人」变成「定规矩、派任务、验收和拍板的人」。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-19",
-      "title": "可灵的新图像模型 Kling Image 4.0 来了，可以直接出原生8K图了。而且它的组图功能，也让我们不用一张一张反复交代同样的要求。老金这篇文章教你 有了清晰的大图，怎么把它做成你真正要用的广告、穿搭组图和商品长图？",
+      "date": "2026-12-08",
+      "title": "过去三天，作者用 Antigravity 里的 Gemini 4 Neon + Google Flow 这套组合，全程没打开过一次 AE，跑出了 5 条很有质感的真实商业大片：喜茶、霸王茶姬、茶百道、瑞幸、Manner。看看他是怎么做的？",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-19",
-      "title": "元子在搭建了18个AI助手后，却被源源不断的消息与待办裹挟，后来幡然醒悟：AI可以近乎零成本完成执行，却替代不了人的在场成本，注意力才是人机协作的核心。还给出了可直接复用的注意力保护方案：任务分层归档、沉淀个人偏好准则、严格控制每日高专注时长。",
+      "date": "2026-12-08",
+      "title": "装好 Antigravity 就敲提示词，等于没装。作者翻完 230 个社区插件，挑出了 10 个共 49.2 万星的开源插件。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-19",
-      "title": "作者的开源项目 lemo-animi，是一个Codex和Claude都可以使用的定格动画插件。感兴趣可以下载试试！",
+      "date": "2026-12-08",
+      "title": "沙箱是一个很反直觉的东西。平时不管是在学校学操作系统，还是在公司写业务代码，大家接触的都是“怎么让程序跑起来”；很少有人一上来就去想“怎么把一个不可信的程序关在系统里”。这是沙箱系列第 2 篇，先把最容易漏的这个缺口堵上。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-19",
-      "title": "作者分享了独立制作AI商业广告片的全流程，或许可以帮你避开堆砌特效、叙事空洞的坑，做出贴合产品价值的商业短片。",
+      "date": "2026-12-08",
+      "title": "如果你最近在用 Claude Code 和 Codex，或者在折腾 Antigravity、Grok Bot 写代码，这周大概率在 X（Twitter）上被同一个名字刷屏了：「土豆姐」。一起看看她的一些实战方法论合集。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-19",
-      "title": "《 。》作者开源了基于DeepSeek Harness搭建的公众号成稿台，把原本散落在各处的AI能力整合到了一个统一的工作台。不仅支持定向分段改稿、AI内容质检、自定义IP封面、智能配图与SVG动画生成，一站式完成排版，还附带排期和数据复盘，沉淀经验复用为Skill。插件可灵活替换技能与画风，适配个人创作习惯。快来上手试试！",
+      "date": "2026-12-08",
+      "title": "全新发布的HappyWan视频生成大模型，在生成时长、参考能力、画面质感、编辑能力及多语言适配上全面升级。我们不断突破真实感、一致性、可控性与创作智能的能力边界，将新一代视频创作能力融为一体，拓展视频创作的更多可能性。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-18",
-      "title": "饼干哥哥借助DeepSeek Harness、REA、Craft Anything，仅花费两天、百元成本，就能全栈复刻短剧工作台，还原了交互界面、后端接口，还可蒸馏剧本相关Skill。这篇文章清晰拆解了三层复刻流程，适合想研究AI短剧产品架构、Agent驱动全栈开发的开发者，参考整套项目落地思路。",
+      "date": "2026-12-08",
+      "title": "全公司都在用 AI，账号也发了，可这半年真正干成的事变多了吗？MIT 追踪 300 多个企业项目，其中 95% 对利润的贡献几乎为 0。Anthropic 的随机实验更直白：免费提供每月 200 美元的会员，采用率一度升到 80%，最终交出的成果只多了 4%。背后究竟是什么原因呢？",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-18",
-      "title": "这篇文章拆解了一个有意思的行业反转：曾经热度拉满的AI浏览器逐步退潮，古老的TTY终端反而在AI编程Agent场景重回主流。文中梳理了SSH、Mosh、Web-PTY、tmux等方案的优劣边界，给出了清晰的自研红线，同时还给出了配套的隔离方案、密钥治理、移动端远程接管的选型思路，或许可以帮你少走弯路。",
+      "date": "2026-12-07",
+      "title": "语音模型一周一个新名字，做配音时该先打开哪个页面？这篇把近期 AI 声音模型整理成了两张表，你可以按需选择。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-18",
-      "title": "这几天梦飞刚把市面上主流的五个国产模型拉出来做了一轮横评，今天把实测结果跟大家分享一下。分别是：豆包 Seed evolving、DeepSeek V4.1 Flash、Kimi-K3.1pro、GLM-5.3-flash、腾讯 HY4。每个模型各做了 6 个网页，再去跑 4 个长程工程题。加起来一共 50 轮测试。看看各个模型的效果如何！",
+      "date": "2026-12-07",
+      "title": "每天刷十几个平台，看到的却是同一条 AI 新闻反复搬运，还总怕漏掉新东西。卡尔分享了自己的信息筛选流程：用 X List 追踪一手来源，通过 Grok Bot 定时检索、溯源去重，再结合圈内转发和 XHunt 热榜，补充关注列表之外的新发现。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-18",
-      "title": "如果你刚接触 Meta 的个人 AI 助手 Muse，平时可能只用它聊聊天、查资料，或者试着生成过一两张图片。但当你真的想用它做一条「能发出去的完整短视频」时，大概率会遇到人物换脸、肢体畸变、长视频慢放、额度消耗快等高频坑点。作者这篇文章分享了一些对应的解决办法，可以试试！",
+      "date": "2026-12-07",
+      "title": "在同一个任务里，智能体的数量从 1 个增长到 500 个，谁来负责定义它的权限、采纳的业务口径和责任边界？这篇文章讲解了企业在把业务交给 AI 之前必须补上的四层治理。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-18",
-      "title": "作者把枯燥的额度列表做成了镭射分级卡牌与 ASCII 字符海洋钓鱼交互，把查羊毛变成趣味体验。而且还给出一条实用提示词，一起上手试试。",
+      "date": "2026-12-07",
+      "title": "从 M3 受挫到 M4 发布，MiniMax 做了哪些调整，为什么创始人仍只给新模型打 50 分？Kyle 的伙伴日复盘，把组织重整、行业专家参与训练，以及算力受限下重做基础设施的过程串了起来，也梳理了 H3 视频模型和待开源的 Harness 动向。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-18",
-      "title": "《Kling Image 4.0使用指南 》Kling Image 4.0 在画面真实感、文字表现力、指令理解与一致性上实现显著提升，让光影质感更自然、图文设计更出彩、复杂构想更准确地呈现。同时，原生 8K 超高清画质带来丰富细节，连贯组图支持一次描述展开成套创作，为单张画面的精细表达与成套内容的高效创作提供更完整的支持。快来试试效果如何！",
+      "date": "2026-12-07",
+      "title": "一句“帮我优化一下”，AI 很容易改两处就交差；换成“快 100 倍”，又该怎么防止它乱改、虚报成果？老金拆解了土豆姐的几组提示词。一起看看都有哪些小秘诀！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-18",
-      "title": "Seedance 又又又更新了，这次是火山引擎新发的 Seedance 2.5 flash，除了火山方舟能调 API，不少平台这几天也在陆续上。小歪就顺手跑了一轮，短剧、人物表演、镜头调度和风格画面都试了，一起先看看效果，最后再来聊大家最关心的积分和速度！",
+      "date": "2026-12-07",
+      "title": "HappyWan 是面向剧情、广告和多语言内容创作的多模态视频生成模型。单次生成最长 45 秒，多模态参考最多 70 个。这份 HappyWan 案例库覆盖剧情短片、商品广告、动作场面和视频编辑，逐条标出运镜、角色一致性、材质与情绪表达的观察点。欢迎一起来共创！",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
-      "date": "2026-11-18",
-      "title": "AI应用赛道融资趋紧，不少独立开发者、创业者不知道该往哪发力。作者这篇内容避开内卷的底层基建，给普通人列出了两条务实的落地方向。不要盲目追逐新技术热点，从身边真实的消费痛点入手，普通人也能找到适合自己切入的AI生意机会。",
+      "date": "2026-12-07",
+      "title": "AI 视频可能做了几十版素材，但一放到现场屏幕上就全部不可用，问题通常出在流程上，而不是模型上。这篇拆解了 Yuri 百米巨幕 AI 演唱会使用的工作流，适合做 MV、演出 VJ 的创作者参考。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "AI 能写歌、翻唱、配音了，作品发布后能否获得收益，又有哪些授权边界？本期《AI 音乐周刊》把创作工具与行业规则放在一起看，梳理版权争议、平台分成变化，以及视频配音、照片成歌、旋律生成歌曲等新功能。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
