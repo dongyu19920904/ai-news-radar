@@ -54,16 +54,18 @@ def test_hubtoday_reads_the_migrated_feed_with_source_dates():
 def test_collectors_replace_breakfast_and_include_public_upstream_additions(monkeypatch):
     names = [
         "fetch_official_ai_updates", "fetch_curated_ai_media", "fetch_follow_builders",
-        "fetch_techurls", "fetch_buzzing", "fetch_iris", "fetch_bestblogs", "fetch_tophub",
+        "fetch_techurls", "fetch_buzzing", "fetch_bestblogs", "fetch_tophub",
         "fetch_zeli", "fetch_hacker_news_algolia", "fetch_ai_hubtoday", "fetch_aibase",
         "fetch_aihot", "fetch_newsnow", "fetch_github_trending", "fetch_producthunt",
     ]
     for name in names:
         monkeypatch.setattr(news, name, lambda *_args: [])
     monkeypatch.setattr(news, "fetch_ai_breakfast", lambda *_args: pytest.fail("retired source must stay offline"))
+    monkeypatch.setattr(news, "fetch_iris", lambda *_args: pytest.fail("retired source must stay offline"))
     _, statuses = news.collect_all(object(), NOW)
     site_ids = {row["site_id"] for row in statuses}
     assert "aibreakfast" not in site_ids
+    assert "iris" not in site_ids
     assert {"curated_media", "hackernews", "github_trending", "producthunt"} <= site_ids
 
     def failure(*_args):
