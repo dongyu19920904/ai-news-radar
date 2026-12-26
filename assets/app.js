@@ -143,6 +143,36 @@
     return secondary && secondary !== primary ? secondary : "";
   }
 
+  function renderHeadline(link, primary, secondary = "") {
+    const heading = core.headlinePreview(primary);
+    const subtitle = core.headlinePreview(secondary);
+    const main = document.createElement("span");
+    main.textContent = heading;
+    link.replaceChildren(main);
+    if (subtitle) {
+      const sub = document.createElement("span");
+      sub.className = "title-sub";
+      sub.lang = "en";
+      sub.textContent = subtitle;
+      link.appendChild(sub);
+    }
+    if (heading === primary && subtitle === secondary) return;
+
+    const details = document.createElement("details");
+    details.className = "headline-full";
+    const summary = document.createElement("summary");
+    summary.textContent = "完整标题与附文";
+    details.appendChild(summary);
+    for (const [text, lang] of [[primary, ""], [secondary, "en"]]) {
+      if (!text) continue;
+      const paragraph = document.createElement("p");
+      if (lang) paragraph.lang = lang;
+      paragraph.textContent = text;
+      details.appendChild(paragraph);
+    }
+    link.after(details);
+  }
+
   function itemHaystack(item) {
     return [
       itemTitle(item),
@@ -326,7 +356,7 @@
     if (!item || !core.safeHttpUrl(item.url)) return;
     state.currentStory = item;
     const saved = savedEntryFor(item);
-    els.storyDialogTitle.textContent = itemTitle(item);
+    els.storyDialogTitle.textContent = core.headlinePreview(itemTitle(item));
     els.storyDialogMeta.textContent = [item.site_name, item.source, itemTimeLabel(item)]
       .filter(Boolean)
       .join(" · ");
@@ -533,17 +563,7 @@
     if (timeValue) time.dateTime = timeValue;
 
     const title = node.querySelector(".title");
-    title.textContent = "";
-    const primary = document.createElement("span");
-    primary.textContent = itemTitle(item);
-    title.appendChild(primary);
-    const subTitle = itemSubTitle(item);
-    if (subTitle) {
-      const secondary = document.createElement("span");
-      secondary.className = "title-sub";
-      secondary.textContent = subTitle;
-      title.appendChild(secondary);
-    }
+    renderHeadline(title, itemTitle(item), itemSubTitle(item));
     safeLink(title, item.url);
 
     const save = node.querySelector(".save-button");
@@ -648,7 +668,6 @@
       title.className = "briefing-card__title";
       title.target = "_blank";
       title.rel = "noopener noreferrer";
-      title.textContent = itemTitle(item);
       safeLink(title, item.url);
       const action = document.createElement("button");
       action.className = "note-button";
@@ -656,6 +675,7 @@
       action.textContent = "读后记一句";
       bindStoryButton(action, item, `三分钟简报第 ${index + 1} 条：先读，再留下自己的判断。`);
       copy.append(meta, title, action);
+      renderHeadline(title, itemTitle(item));
       article.append(number, copy);
       fragment.appendChild(article);
     });
@@ -672,7 +692,7 @@
       return;
     }
     state.previousSurprise = core.itemIdentity(item);
-    els.radarStatus.textContent = `捕捉到：${itemTitle(item)}`;
+    els.radarStatus.textContent = `捕捉到：${core.headlinePreview(itemTitle(item))}`;
     openStoryDialog(item, "这是雷达从当前结果中随机挑出的信号。决定权仍在你手里。");
   }
 

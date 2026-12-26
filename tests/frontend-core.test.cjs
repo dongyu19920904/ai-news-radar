@@ -4,6 +4,21 @@ const core = require("../assets/core.js");
 
 const now = Date.parse("2026-07-31T12:00:00Z");
 
+test("headline previews preserve ordinary titles and stop before pasted newsletter text", () => {
+  for (const title of ["智谱开源 GLM-5.4", "Kimi K3.2 Flash 上线 OpenRouter", "文".repeat(180)]) {
+    assert.equal(core.headlinePreview(title), title);
+  }
+  const lead = "第 127 期：睡个好觉。";
+  assert.equal(core.headlinePreview(lead + "后续正文".repeat(610)), lead + "…");
+  const english = "BestBlogs.dev Issue #127: Sleeping on It.";
+  assert.equal(core.headlinePreview(english + " Extended text.".repeat(450)), english + "…");
+});
+
+test("headline previews bound unbroken text without splitting supplementary characters", () => {
+  assert.equal(core.headlinePreview("字".repeat(79) + "🚀" + "a".repeat(200)), "字".repeat(79) + "🚀…");
+  assert.equal(core.headlinePreview("🚀".repeat(100)), "🚀".repeat(100));
+});
+
 test("snapshot freshness uses the reader clock and warns after six hours", () => {
   assert.deepEqual(core.snapshotFreshness("2026-07-31T11:00:00Z", now), { stale: false, ageHours: 1 });
   assert.equal(core.snapshotFreshness("2026-07-31T06:00:00Z", now).stale, false);

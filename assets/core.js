@@ -33,6 +33,17 @@
     return Number.isFinite(parsed) ? parsed : fallback;
   }
 
+  // Some publishers put an entire newsletter in the headline field.
+  // Only shorten the display copy; keep the source text for search and disclosure.
+  function headlinePreview(text) {
+    if (text.length <= 180) return text;
+    const points = Array.from(text);
+    if (points.length <= 180) return text;
+    const lead = points.slice(0, 80).join("");
+    const end = lead.search(/[。！？!?\n]|\.\s/u);
+    return (end >= 8 ? lead.slice(0, end + 1) : lead).trimEnd() + "…";
+  }
+
   function itemIdentity(item) {
     const safeUrl = safeHttpUrl(item?.url);
     if (safeUrl) return safeUrl;
@@ -169,6 +180,7 @@
     MAX_TAKEAWAY_LENGTH,
     activityDate,
     dailyProgress,
+    headlinePreview,
     itemIdentity,
     itemScore,
     parseSavedEntries,

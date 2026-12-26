@@ -610,6 +610,27 @@ h3 {
   font-size: var(--text-xs);
 }
 
+.briefing-card__title,
+.news-card .title,
+.headline-full {
+  overflow-wrap: anywhere;
+}
+
+.headline-full {
+  font-size: var(--text-sm);
+  margin-block-end: var(--space-md);
+}
+
+.headline-full summary {
+  padding-block: var(--space-sm);
+  font-weight: 700;
+}
+
+.headline-full p {
+  margin-block-start: var(--space-sm);
+  white-space: pre-wrap;
+}
+
 .briefing-card__title {
   display: block;
   margin-block-end: var(--space-lg);
@@ -1439,7 +1460,7 @@ button:disabled:active,
 
   .briefing-card {
     grid-template-columns: 1fr;
-    align-content: space-between;
+    align-content: start;
   }
 
   .briefing-card:nth-child(2) {
